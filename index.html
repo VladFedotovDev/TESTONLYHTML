@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nord Kitchen</title>
+    <meta
+      name="description"
+      content="Простой адаптивный HTML-сайт для камерного городского кафе."
+    >
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Nord Kitchen">
+        <span class="brand-mark">N</span>
+        <span>Nord Kitchen</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#booking">Бронь</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Nord Kitchen">
+        <div class="hero-content">
+          <p class="eyebrow">Кофе, завтраки и городские ужины</p>
+          <h1>Nord Kitchen</h1>
+          <p class="hero-copy">
+            Спокойное кафе в центре города: свежая выпечка утром, сезонные блюда днем
+            и аккуратная винная карта вечером.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">Забронировать стол</a>
+            <a class="button secondary" href="#menu">Посмотреть меню</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro" id="about">
+        <div>
+          <p class="section-kicker">О месте</p>
+          <h2>Простая еда, чистый вкус и дружелюбная атмосфера.</h2>
+        </div>
+        <p>
+          Мы готовим из сезонных продуктов, меняем спецпредложения каждую неделю
+          и держим меню компактным, чтобы каждое блюдо было свежим и понятным.
+        </p>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <p class="section-kicker">Популярное</p>
+          <h2>Меню на каждый день</h2>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+              alt="Чашка кофе на столе"
+            >
+            <div>
+              <h3>Фильтр-кофе</h3>
+              <p>Светлая обжарка, ягоды, цитрус и мягкое послевкусие.</p>
+              <strong>240 ₽</strong>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80"
+              alt="Тост с яйцом и зеленью"
+            >
+            <div>
+              <h3>Тост с яйцом</h3>
+              <p>Ржаной хлеб, яйцо пашот, зелень, сливочный соус.</p>
+              <strong>430 ₽</strong>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img
+              src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=900&q=80"
+              alt="Паста с овощами и зеленью"
+            >
+            <div>
+              <h3>Паста с томатами</h3>
+              <p>Домашний соус, базилик, пармезан и оливковое масло.</p>
+              <strong>590 ₽</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section details">
+        <div>
+          <span class="detail-number">08:00</span>
+          <p>Открываемся каждый день без выходных.</p>
+        </div>
+        <div>
+          <span class="detail-number">24</span>
+          <p>Посадочных места для тихих встреч и работы.</p>
+        </div>
+        <div>
+          <span class="detail-number">7</span>
+          <p>Новых позиций в сезонном меню каждую неделю.</p>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking">
+        <div class="booking-copy">
+          <p class="section-kicker">Бронь</p>
+          <h2>Забронируйте стол на сегодня</h2>
+          <p>
+            Оставьте контакт, и администратор подтвердит бронь. Форма демонстрационная,
+            без отправки данных на сервер.
+          </p>
+        </div>
+
+        <form class="booking-form">
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Анна" autocomplete="name">
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 900 000-00-00" autocomplete="tel">
+          </label>
+          <label>
+            Время
+            <input type="time" name="time" value="19:00">
+          </label>
+          <button class="button primary" type="button">Отправить заявку</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Nord Kitchen, ул. Лесная, 12</p>
+      <a href="mailto:hello@nord-kitchen.example">hello@nord-kitchen.example</a>
+    </footer>
+  </body>
+</html>
